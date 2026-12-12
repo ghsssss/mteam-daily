@@ -174,9 +174,9 @@ function buildProfileLines(p) {
   if (mc.bonus != null) lines.push(`魔力值: ${mc.bonus}`);
   if (mc.shareRate != null) lines.push(`分享率：${trunc(mc.shareRate, 2)}`);
   const up = fmtGB(mc.uploaded);
-  if (up) lines.push(`上傳量：${up}`);
+  if (up) lines.push(`上传量：${up}`);
   const down = fmtGB(mc.downloaded);
-  if (down) lines.push(`下載量：${down}`);
+  if (down) lines.push(`下载量：${down}`);
   return lines;
 }
 
